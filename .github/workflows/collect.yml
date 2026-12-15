@@ -16,6 +16,8 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - run: python collect.py
+        env:
+          HELIUS_KEY: ${{ secrets.HELIUS_KEY }}
       - run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
